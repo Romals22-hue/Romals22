@@ -1,0 +1,19 @@
++ Přidána nová sekce pro nákup herních Coins
++ Kompletně přepracovaná pravidla pro Gangy (nové body, úpravy, struktura)
++ Přidána samostatná stránka pro Nelegální Pravidla
++ Přidána nová tlačítka mezi kategoriemi pravidel (Gang / Nelegál / Obecná)
++ Opraveno zarovnání a rozložení textu u pravidlových stránek
++ Přidána lepší responzivita pro mobilní zařízení
++ Upraven design nadpisů a rozšířené textové formátování
++ Odstraněny staré neplatné části pravidel a nahrazeny aktuální verzí
++ Web nyní používá sjednocený styl tlačítek a UI prvků
++ Aktualizována struktura HTML kódu pro lepší přehlednost a úpravy do budoucna
++ Přidán nový container systém pro centrování textu (pravidla-wrapper)
++ Opraveno zarovnání obsahu, které dříve ujíždělo doprava
++ Doplněna nová pravidla pro Drive-by / Pull-up / CK / Manhunt
++ Přidána nová zakázaná RP pravidla do sekce Lore postav
++ Přidán automatický rozdělovací systém stránek (každá pravidla → vlastní URL)
++ Přidán přípravený prostor pro budoucí funkce (Whitelist, Logy, Databáze)
++ Přidán nový vizuální styl pro nadpisy, texty a sekce
++ Vylepšena kompatibilita s Discord embed náhledem při sdílení odkazu
++ Přidán nový gradient styl do tlačítek (hover efekty, animace)
